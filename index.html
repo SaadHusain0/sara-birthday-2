@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>A Birthday Surprise 💗 for my Sara</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Pacifico&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated background -->
+    <div id="heartBackground"></div>
+    <div id="confetti"></div>
+
+    <!-- Music -->
+    <audio id="bgMusic" loop>
+        <source src="assets/music4.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music control -->
+    <button
+        id="musicButton"
+        class="music-button"
+        aria-label="Play or pause music"
+    >
+        🎵
+    </button>
+
+    <!-- =====================
+         INTRO PAGE
+    ====================== -->
+
+    <section id="introPage" class="page active">
+
+        <div class="intro-content">
+
+            <div class="sparkles">✦Good Morning✦</div>
+
+            <p class="eyebrow">
+                Hey you (˶˃ᆺ˂˶)
+            </p>
+
+            <h1 class="intro-name">
+                Pookie 💗
+            </h1>
+
+            <img
+                class="intro-heart"
+                src="assets/cat.jpg"
+                alt="cute cat"
+            >
+
+            <p class="intro-text">
+                Today is not an ordinary day...
+            </p>
+
+            <h2 class="birthday-reveal">
+                IT'S MY SARA'S BIRTHDAY! 😊🎂🎉
+            </h2>
+
+            <button
+                class="main-button"
+                onclick="startSurprise()"
+            >
+                Open your surprise 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================
+         ENVELOPE PAGE
+    ====================== -->
+
+    <section id="envelopePage" class="page">
+
+        <div class="envelope-section">
+
+            <p class="eyebrow">
+                A special delivery for my Cutie Pie 💌
+            </p>
+
+            <h1 class="page-title">
+                Tap the envelope 
+            </h1>
+
+
+            <div
+                id="envelopeWrapper"
+                class="envelope-wrapper"
+                onclick="openEnvelope()"
+            >
+
+                <!-- LETTER -->
+
+                <div class="letter">
+
+                    <div class="letter-content">
+
+                        <p class="letter-small">
+                            For my birhday girl...
+                        </p>
+
+                        <h2>
+                            Happy Birthday, Sara!😘
+                        </h2>
+
+                        <div class="letter-line">
+                            ♥ ♥ ♥
+                        </div>
+
+                        <p>
+                            Allah ke naam se shuru.
+                            Yawm-e-wiladat mubarak ho...
+                            Allah ta'ala Nabi-e-Akram (S.A.W.) ke sadke tumhaari zindagi ko be-shumaar
+                            khushiyon se bhar de aur tumhe is saal be-shumaar
+                            nematon se nawaze.        
+                        </p>
+
+                        <p>
+                            Allah ta'ala Hazrat-e-Ali (R.A.) ke sadqe 
+                            aane waale saalon ko tumhaare liye asaan
+                            banaye.
+                        </p>
+
+                        <p>
+                            Allah ta'ala Hazrat-e-Fatima (R.A.) ke sadqe
+                            tumhe unki kaneez banaye, aur unki seerat par chalaye. Aur meri dua hai ki tum unke raaste par chalo aur parda karo. Aur Allah tumhe be hayaaiyonse door rakhe aur jannat me ala se ala maqaam de.
+                        </p>
+
+                        <p>
+                            Allah ta'ala tumhe seedhe raaste par chalaye
+                            aur Maslak-e-Alahazrat par qayam rakhe.
+                        </p>
+
+                        <p>
+                           Hum tumhaare liye dua karte hai ki tum hamesha
+                           khush raho aur khushiyan failaati raho.
+                        </p>
+
+                        <p class="letter-ending">
+                            Hum tumhe ek baar aur tumhe Birthday wish karna chahenge
+                            Allah tumhaari umr me barkat de... (Amin)
+                        </p>
+
+                        <p class="letter-sign">
+                            From your, Saad
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ENVELOPE -->
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="envelope-left"></div>
+
+                    <div class="envelope-right"></div>
+
+                    <div class="envelope-bottom"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-seal">
+                        💗
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <p id="envelopeHint" class="tap-hint">
+                Tap once to open the letter
+            </p>
+
+
+            <!-- CONTINUE BUTTON -->
+
+            <button
+                id="letterContinueButton"
+                class="main-button letter-continue"
+                onclick="showPage('funPage')"
+            >
+                Continue
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================
+         FUN PAGE
+    ====================== -->
+
+    <section id="funPage" class="page">
+
+        <div class="content-card">
+
+            <p class="eyebrow">
+                Important investigation
+            </p>
+
+            <h1 class="page-title">
+                Some facts about you
+            </h1>
+
+
+            <div class="message-card">
+
+                <h2>
+                    Fact number one
+                </h2>
+
+                <p>
+                    Hard to described by words. Because there are not words as beautiful as you!.
+                </p>
+
+            </div>
+
+
+            <div class="message-card">
+
+                <h2>
+                    Fact number two
+                </h2>
+
+                <p>
+                    Heart is softer than cotton and beautiful than peatals of flower.
+                </p>
+
+            </div>
+
+
+            <div class="message-card">
+
+                <h2>
+                    Final conclusion
+                </h2>
+
+                <p>
+                    It's hard to forget about you!
+                </p>
+
+            </div>
+
+
+            <button
+                class="main-button"
+                onclick="showPage('photoPage')"
+            >
+                Next Surprise for my Pookie
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- =========================
+         PHOTO SLIDESHOW
+    ========================== -->
+
+    <section id="photoPage" class="page">
+
+        <div class="photo-page-content">
+
+            <p class="eyebrow">
+                A few Pookie moments 📸
+            </p>
+
+            <h1>Memory time 💗</h1>
+
+            <p>
+                Some peoples stay in heart instead of mobile.
+                Kabhi kadar aisa mehsoos hone lagta hai ki hum kuch zyada hi serious le lete hai dosti ko. Tumse photo maangi tumne di hi nahi. Shayad hum hi zyada jaldi logon par bharosa karne lagte hai. Khair nahi di to nahi di... shayad hum kuch zyada pasand nahi aate logon ko. Aksar hum zyada hi umeedein kar lete hai logon se leking bhool jaate hai jaisa hum unke baare me soche waisa wo mere baare me soche aisa zaroori to nahi hai na.
+            </p>
+
+            <div class="slideshow">
+
+                <!-- CHANGE PHOTOS HERE -->
+
+                <div class="slide active-slide">
+                    <img
+                        src="assets/photo1.jpg"
+                        alt="Memory 1"
+                    >
+                </div>
+
+                <div class="slide">
+                    <img
+                        src="assets/photo2.jpg"
+                        alt="Memory 2"
+                    >
+                </div>
+
+                <div class="slide">
+                    <img
+                        src="assets/photo3.jpg"
+                        alt="Memory 3"
+                    >
+                </div>
+
+                <button
+                    class="slide-button previous"
+                    onclick="previousSlide()"
+                >
+                    ❮
+                </button>
+
+                <button
+                    class="slide-button next"
+                    onclick="nextSlide()"
+                >
+                    ❯
+                </button>
+
+            </div>
+
+
+            <div id="dots" class="dots"></div>
+
+            <p class="photo-caption">
+                Some moments deserve a place in the story. 💗 (Photo di hi nahi to ab kya hi kahe.)
+            </p>
+
+
+            <button
+                class="main-button"
+                onclick="showPage('heartPage')"
+            >
+                Read something real 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         HEARTFELT MESSAGE
+    ========================== -->
+
+    <section id="heartPage" class="page">
+
+        <div class="heart-card">
+
+            <div class="heart-top">💌</div>
+
+            <p class="eyebrow">
+                Take your time to Read It.
+            </p>
+
+            <!-- EDIT THIS MESSAGE ANYTIME -->
+
+            <h1>Yawm-e-wiladat mubarak ho, Sara. ❤️🎂</h1>
+
+            <p>
+                Sabse pehle, tumhe Yawm-e-wiladat ki bohat bohat mubarakbaad. Aaj ka din tumhaare liye beshumaar khushiyon, khoobsurat lamhon aur dil ko sukoon ka paigaam le kar aaye. Meri dua hai ki Allah tumhaari zindagi ko apni rehmaton se munawwar kare, tumhaare har neik khwaahishon ko ek din khoobsurat haqeeqat me badal de. Aur tumhein hamesha aise logon ki sohbat naseeb ho jin ke darmiyaan tum khud ko mehfooz aur khush mehsoos karo. Meri dua hai ki tumhein har us cheez ka sukoon mile jiske liye tumhaara dil khamoshi se dua karta hai.
+            </p>
+
+            <p>
+                Zindagi me kuch din sirf calender ki dates par darj ki hui tareekhein nahi hoti hai, balki wo hamein un logon ki ahmiyat yaad dilane ka mauka deti hai jo hamari zindagi ke safar me kisi na kisi khoobsurat yaad ka hissa ban jaate hai. Aaj tumhaara birthday hai aur mai chahata hun ki is mauke par tumhe ye ehsaas ho ki tum meri zindagi me mehez ek jaan-pehchaan nahi balki ek aisi dost ho jis ki maujoodgi mere liye bahut ahmiyat rakhti hai.
+            </p>
+
+            <p>
+               Zindagi ke safar mein bohat se log milte hain. Kuch log chand lamhon ke liye saath chalte hain, kuch sirf yaadon ka hissa ban jaate hain, aur kuch aise hote hain jo apni maujoodgi se hamare waqt ko khoobsurat bana dete hai.
+            </p>
+
+            <p>
+                Aur tum unhi logon mein se ho.
+             </p>
+
+            <p>
+                Sara, tumse baat karna mere liye hamesha ek accha ehsaas raha hai. Main shayad har waqt apni feelings ko sahi alfaazon se bayaan na kar saku lekin iska matlab ye hargiz nahi hai ki tumhaari meri zindagi me koi qeemat nahi hai. Kuch logon ki ahmiyat lafzon se zyada unki maujoodgi me mehsoos hoti hai, aur tumhaari maujoodgi mere liye waqai qeemti hai.
+            </p>
+
+            <p>
+               Sara, main tumhari zindagi mein kisi aise shakhs ki tarah yaad nahi rehna chahata hoon jo sirf achhe waqt me saath ho. Mai chahta hoon ki meri dosti tumhaare liye ek behtareen ahsaas ho, jahan tum apni baat keh sako, apni khushiyan baant sako, apne dukh ko suna sako bina khauf ke ki mai tumhare qirdaar par laan-taan karunga. Mai hamesha tumhaari baaton ko mehfooz rakhunga. Aur hamesha acchi salah de kar madad karne ki poori koshish karunga.
+            </p>
+
+            <p>
+                Meri nazar me dosti sirf baat karne ya fir kisi se jaan-pehchaan kar lene ko nahi kehte hai. Balki meri nazar me dosti ka matlab hai ki saamne wale ki baat ko ahmiyat dena, uska har pal saath dena aur saamne waale se izzat se pesh aana. Dosti wo nahi hoti hai jahan insaan har baat kehne ka haq samajhne lage, balki wo hai jahan har baat ke saath doosre ke dil aur uski feelings ka khayal rakha jaaye.
+            </p>
+
+            <p>
+                Tum meri zindagi me aaye hue un logon me so ho jinhe mai dil se ahmiyatdeta hoon. Aur meri khwaish hai ki tumhe meri dosti me kabhi bhi apni qeemat par shak na ho!
+            </p>
+
+            <p>
+                Main chahata hoon ki hamari dosti me wahi khuloos (sincerity) rahe jo ek rishte ko khoobsurat banati hai. Hum ek doosre ke saath mazaak kar sake, hans sakein aur apni baatein be-takallufi (comfortably) se bata sake. Lekin is be-takallufi ke saathek doosre ka adab (respect) bhi hamesha karte rahe.
+            </p>
+
+            <p>
+                Kyu ki kabhi kabhi insaan apne kisi qareebi dost ke saath itna aaraam mehsoos karta hai ki use ehsaas hi nahi rehta hai ki uske kuch alfaaz ya rawaiye (behaviour) saamne waale ke dil par kya asar daal rahe hai. Main jaanta hun ki har mazaak ka maqsad takleef dena nahi hota. Har baat ke peeche koi buri niyat bhi nahi hoti. Lekin kabhi-kabhi kuch be-irada (unintentioanlly) kahi hui baatein dil ko choo jaate hai aur kuch ahsaas aise hote hai ki jinhe insaan fauran bayaan karna munasib nahi samajhta hai
+            </p>
+
+            
+            <p>
+                Mai agar kisi baat par muskura deta hun to uska matlab be fikri nahi hoti hai, aur meri har khamoshi ka matlab ye nahi hota hai ki mere dil par koi baat asar nahi karti hai. Main bhi unhi insaano me ho jinki apni feelings, apni izzat-e-nafs (self-respect) aur apna waqar hai. Mai chahata hun ki tum be-takallufi me in sab cheezon ko mat bhulna. Kabhi kuch baatein mujhe andar se udaas kar deti hain. Shayad us waqt maine kuch na kaha ho aur use mazaak me taal diya ho, ya fir us waqt apni kaifiyat (state of feelings) ko alfaaz na de paa raha hon.
+            </p>
+            
+            <p>
+                Main tumse kisi banawati rawaiye ki umeed nahi rakhta. Main nahi chata ke tum mere saamne apni baat kehen se pehle har lafz ko tolne lago. Bas meri itni si khwahish hai ke humari dosti me wo nazakat (sensitivity) hamesha rahe jo kisi apne rishte me hoti hai. Mai ye hargiz nahi chaunga ki tumhaari be-takallufi be-qadri me tabdeel ho jaaye.
+            </p>
+
+            <p>
+                Main chahatahoon ke tum meri khamoshi ko kabhi meri kamzori na samjho, aur meri bardasht ko kabhi yeh na samjh lena ki meri feelings ki koi ahmiyat nahi. Mere liye tumhaari dosti qeemti hai, aur isi liye mai chahta hoon ke is dosti mein hum dono ki izzat ki qadr ho. Kisi bhi rishte ko khoobsurat banane ke liye sirf alfaaz kaafi nahi hote hai balki use saath accha rawaiye bhi zaroori hota hai.
+            </p>
+
+            <p>
+               Agar kabhi kisi baat se tumhein takleef hui ho, agar kabhi mere alfaaz se tumhe bura laga ho ya fir meri harkat ne tumhein udaas kiya ho to mai tahe dil se ma'azrat chahata hoon. Main yeh nahi kehta ke main hamesha sahi hota hoon. Mai bhi ek insaan hoon mai bhi galtiyan karta hoon, kabhi apni baat samjha nahi pata, aur kabhi apne rawaiye par khud bhi gaur karne ki zaroorat hoti hai.
+            </p>
+
+            <p>
+                Main chahata hoon ki hamari dosti main agar kabhi ikhtilaaf (disagreement) aaye, to woh ego ka maasla na bane. Agar kabhi koi baat buri lage, toh hum use samjhane ki koshish karein. Agar kabhi galti ho to us galti ko maan lene ka jazba bhi rakhe.
+            </p>
+
+            <p>
+               Sara, mai hamesha tumhaare liye accha hi chahata hun. Main chahata hun ki tum kabhi apni khushi ko kisi doosre ki marzi se na jodo. Apni zindagi ko koobsurti se jiyo aur apne khwaabon par yaqeen rakho lekin apni zindagi jeene ke chakkar me kabhi bhi haya ko nazar andaaz na karna. Zindagi me waqt ke saath bahot kuch badal jaata hai, log door ho jaate hai aur kabhi kabhi itna mashroof (busy) ho jaate hai ki baat karne ka mauka hi nahi milta. Iska matlab ye nahi hota hai ki hum ek doosre ko time nahi dena chahate hai, kabhi kadar riston me waqt nahi balki lagaav maayne (matter) rakhta hai.
+            </p>
+
+            <p>
+             Meri dua hai ki tumhaari zindagi mai aise hi khoobsurat lamhe aur khoobsurat log aate rahe jo tumhaari izzat ki qadr kare. Aaj tumahare wiladat ke mauke par mai sirf tumhe mubarakbaad hi nahi dena chahata tha balki tumhe ye bhi ehsaas dilana chahata tha ki tum meri zindagi me kya mayne rakhti ho. Allah ta'ala se meri dua hai ki wo tumhe tamam buri nazar, bure logon aur bure haadson se mehfooz rakhe. Hamesha khush raho aur logon ki zindagi ka wo hissa banna jise log yaad kar ke muskuraaye. 
+            </p>
+
+            <p>
+                Hum shayad kabhi acche dost ban hi nahi paaye kisi ke, shayad mera mazaak karna logon ko meri kamzori ka ehsaas karata ho, ya fir mai hi logon par jaldi bharosa kar leta hun, ya fir mujhe ye pata hi nahi ki accha dost kaise bante hai. Khair... tumhaare saath bitaaya hua har lamha kaafi hi accha tha Sara lekin pata nahi hume aisa kyu lagta hai ki hum hi tumhe force kar rahe hai apna dost banane ko. Haan mere dost bahut kam hai, lekin mai unki aur unki izzat aur feelings ki bahut qadr karta hun. Haan, jaante hai ki tumhaare bahut dost honge aur tumhe hume bhoolne me time nahi lagega lekin tum meri zindagi ka ek ahem pehlu thi lekin ab mera zameer ijazat nahi deta hai tumhe aur force karne ke liye "ki tum meri dost bano". Tumse mil kar accha laga Sara aur aaj tumne photo bhi nahi di to hame aur kharaab laga.
+            </p>
+
+
+
+            <p class="final-heart-message">
+                Happy Birthday once again, 🎂💗
+            </p>
+
+            <button
+                class="main-button"
+                onclick="showPage('questionPage')"
+            >
+                One last question 👀
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- =====================
+         QUESTION PAGE
+    ====================== -->
+
+    <section id="questionPage" class="page">
+
+        <div class="question-card">
+
+            <p class="eyebrow">
+                Very serious question...
+            </p>
+
+            <h1 class="page-title">
+                Do you love me? 😁
+            </h1>
+
+            <p>
+                Choose carefully.
+            </p>
+
+
+            <div class="question-buttons">
+
+                <button
+                    id="yesButton"
+                    class="yes-button"
+                    onclick="yesClicked()"
+                >
+                    YES
+                </button>
+
+                <button
+                    id="noButton"
+                    class="no-button"
+                >
+                    NO
+                </button>
+
+            </div>
+
+            
+            <img
+            id="randomMeme"
+            src="assets/meme1.jpg"
+            alt="funny meme"
+            >
+
+            <p
+                id="reactionBox"
+                class="reaction-box"
+            >
+                I am watching your answer...
+            </p>
+
+
+            <div
+                id="yesResult"
+                class="yes-result"
+            >
+
+                <div class="cat">
+                    <img
+                        class="cat"
+                        src="assets/cat2.jpg"
+                        alt="funnycat"
+                </div>
+
+                <h2>
+                    Yeah... I knew that.
+                </h2>
+
+                <p>
+                    Obviously.
+                    There was never any doubt.
+                </p>
+
+
+                <button
+                    class="main-button"
+                    onclick="showPage('finalPage')"
+                >
+                    Continue 🎉
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================
+         FINAL PAGE
+    ====================== -->
+
+  
+    <section id="finalPage" class="page">
+
+        <div class="final-card">
+
+            <div class="cake">🎂</div>
+
+            <h1 class="final-title">HAPPY BIRTHDAY!</h1>
+
+            <h2 class="final-name">Pookie 💗</h2>
+
+            <p>
+                I hope you have an amazing day. Aur BTW ye website banane me poore 3-4 din lag gaye lekin haan apni kisi chaheete dost ke liye itna to kar hi sakte hai aur saare messages bhi humne khud likhe hai badi mehnat lag gayi hai yaar umeed karte hai tumhe pasand aayi hogi.
+            </p>
+
+            <p>
+                Smile, eat cake and enjoy your day! 🎂
+            </p>
+            <p>
+                Kuch message aaj ki conversation ke baad hi likhe hai.
+
+            </p>
+            <p>
+                And May be in another life I will be your friend.
+            </p>
+            <p>
+                Website banate samay kaafi hi khush te hum lekin socha nahi tha ki sab kuch aisa khatam karna padega...
+            </p>
+
+            <div class="celebration">
+                🎉 ✨ 🎂 🎁 💗 🎁 🎂 ✨ 🎉
+            </div>
+
+            <button
+                class="main-button"
+                onclick="restartWebsite()"
+            >
+                Replay the website.
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
